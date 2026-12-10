@@ -6,12 +6,12 @@ export function Footer() {
       <Hr />
 
       <Text className="font-regular text-[14px]">
-        AI that handles compliance for you -{' '}
-        <Link href="https://trycomp.ai?utm_source=email&utm_medium=footer">Comp AI</Link>.
+        Living Docs -{' '}
+        <Link href="https://bomberjacket.net">BomberJacket Networks</Link>.
       </Text>
 
       <Text className="text-xs text-[#B8B8B8]">
-        Comp AI | 2261 Market Street, San Francisco, CA 94114
+        BomberJacket Networks | 3260 163rd Ln NW, Andover, MN 55304
       </Text>
     </Section>
   );

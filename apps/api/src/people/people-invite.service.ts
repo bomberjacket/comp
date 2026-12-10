@@ -421,7 +421,7 @@ export class PeopleInviteService {
 
     await triggerEmail({
       to: email,
-      subject: `Access your ${member.organization.name} Employee Portal on Comp AI`,
+      subject: `Access your ${member.organization.name} Employee Portal on Living Docs`,
       react: InvitePortalEmail({
         organizationName: member.organization.name,
         inviteLink,

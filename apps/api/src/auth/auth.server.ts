@@ -293,7 +293,7 @@ export const auth = betterAuth({
       }
       await triggerEmail({
         to: user.email,
-        subject: 'Verify your email for Comp AI',
+        subject: 'Verify your email for Living Docs',
         react: VerifyEmail({ email: user.email, url }),
       });
     },
@@ -505,7 +505,7 @@ export const auth = betterAuth({
         const inviteLink = `${appUrl}/invite/${data.invitation.id}`;
         await triggerEmail({
           to: data.email,
-          subject: `You've been invited to join ${data.organization.name} on Comp AI`,
+          subject: `You've been invited to join ${data.organization.name} on Living Docs`,
           react: InviteEmail({
             organizationName: data.organization.name,
             inviteLink,
@@ -569,7 +569,7 @@ export const auth = betterAuth({
         }
         await triggerEmail({
           to: email,
-          subject: 'One-Time Password for Comp AI',
+          subject: 'One-Time Password for Living Docs',
           react: OTPVerificationEmail({ email, otp }),
         });
       },
@@ -609,7 +609,7 @@ export const auth = betterAuth({
       sendChangeEmailConfirmation: async ({ user, newEmail, url }) => {
         await triggerEmail({
           to: user.email,
-          subject: 'Confirm your email change for Comp AI',
+          subject: 'Confirm your email change for Living Docs',
           react: ChangeEmailConfirmationEmail({
             currentEmail: user.email,
             newEmail,
